@@ -1,4 +1,4 @@
-![Architecture](images/Architecture.png)
+![Architecture](https://github.com/damix55/weekplanner/raw/main/images/Architecture.png)
 
 L'applicazione è suddivisa in tre componenti: frontend, backend e database. Ciascuna componente integra un servizio, rispettivamente **React**, **Django** e **MySQL**. Ciascun servizio è racchiuso all'interno di un container **Docker**.
 
