@@ -5,4 +5,4 @@ L'elemento principale dell'applicazione è il Task. Ne esistono di 3 tipi:
 
 Ad un singolo utente possono essere associati molteplici task dei differenti tipi. Ciascuno dei task verrà visualizzato nell'apposita sezione, in base alla tipologia.
 
-![Schema_Logico](https://github.com/damix55/weekplanner/raw/main/images/SchemaLogico.png)
+![Schema Logico](https://github.com/damix55/weekplanner/raw/main/images/SchemaLogico.png)
